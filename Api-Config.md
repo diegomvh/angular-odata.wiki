@@ -1,5 +1,5 @@
 ```typescript
-import { ApiConfig, EDM_PARSERS } from 'angular-odata';
+import { ApiConfig, EDM_PARSERS, ODataInStorageCache } from 'angular-odata';
 
 //#region ODataApi Imports
 import { NorthwindModelSchema } from './NorthwindModel/northwindmodel.schema';
@@ -11,6 +11,23 @@ export const NorthwindConfig = {
   name: 'Northwind',
   version: '4.0',
   creation: new Date(),
+  default: true,
+  cache: new ODataInMemoryCache({timeout: 60}),
+  errorHandler: (error: HttpErrorResponse) => {
+    if (error.status === 400) {
+      let odataError = // Handle OData Server Errors
+      return throwError(odataError);
+    }
+    return throwError(error);
+  },
+  options: {
+    // 'minimal' | 'full' | 'none'
+    metadata: 'full',
+    withCredentials: true,
+    params: {"$format": "json"},
+    // 'cache-first' | 'cache-and-network' | 'network-only' | 'no-cache' | 'cache-only'
+    fetchPolicy: 'cache-and-network'
+  },
   schemas: [
     NorthwindModelSchema,
     ModelSchema
