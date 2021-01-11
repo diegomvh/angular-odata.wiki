@@ -4,7 +4,7 @@ Welcome to the Angular OData wiki!
 
 * [Api Config](Api-Config)
 * [Service Factory](Service-Factory)
-* [Resources](Resources)
+* [Resource](Resource)
   * [EntitySet](EntitySet)
   * [Entity](Entity)
   * [Singleton](Singleton)
@@ -19,5 +19,5 @@ Welcome to the Angular OData wiki!
   * [Value](Value)
 * [OData Generator](OData-Generator)
 * [Api-Schema](Api-Schema)
-* [Entity Services](Entity-Services)
-
+* [Entity Service](Entity-Service)
+* [Singleton Service](Singleton-Service)
