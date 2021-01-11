@@ -21,10 +21,16 @@ export const NorthwindConfig = {
     return throwError(error);
   },
   options: {
+    // '4.0', '3.0', '2.0'
+    version: '4.0',
+    stringAsEnum: true,
+    ieee754Compatible: true,
+    streaming: true,
     // 'minimal' | 'full' | 'none'
     metadata: 'full',
     withCredentials: true,
-    params: {"$format": "json"},
+    headers: {...},
+    params: {...},
     // 'cache-first' | 'cache-and-network' | 'network-only' | 'no-cache' | 'cache-only'
     fetchPolicy: 'cache-and-network'
   },
