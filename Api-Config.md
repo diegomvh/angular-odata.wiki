@@ -9,6 +9,7 @@ import { ModelSchema } from './ODataWebExperimental/Northwind/Model/model.schema
 export const NorthwindConfig = {
   serviceRootUrl: 'https://services.odata.org/V4/Northwind/Northwind.svc/',
   name: 'Northwind',
+  // '4.0', '3.0', '2.0'
   version: '4.0',
   creation: new Date(),
   default: true,
@@ -21,8 +22,6 @@ export const NorthwindConfig = {
     return throwError(error);
   },
   options: {
-    // '4.0', '3.0', '2.0'
-    version: '4.0',
     stringAsEnum: true,
     ieee754Compatible: true,
     streaming: true,
