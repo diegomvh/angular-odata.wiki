@@ -4,6 +4,16 @@ Welcome to the Angular OData wiki!
 
 * [Api Config](Api-Config)
 * [Service Factory](Service-Factory)
-* [Custom Services](Custom-Services)
-* [OData Generator](OData-Generator)
 * [Resources](Resources)
+  * [EntitySet](EntitySet)
+  * [Entity](Entity)
+  * [Singleton](Singleton)
+  * [NavigationProperty](NavigationProperty)
+  * [Reference](Reference)
+  * [Property](Property)
+  * [Action](Action)
+  * [Function](Function)
+* [OData Generator](OData-Generator)
+* [Api-Schema](Api-Schema)
+* [Entity Services](Entity-Services)
+
