@@ -31,7 +31,15 @@ export const NorthwindConfig = {
     headers: {...},
     params: {...},
     // 'cache-first' | 'cache-and-network' | 'network-only' | 'no-cache' | 'cache-only'
-    fetchPolicy: 'cache-and-network'
+    fetchPolicy: 'cache-and-network',
+    etag: {
+      ifMatch: true,
+      ifNoneMatch: false
+    },
+    prefer: {
+      maxPageSize: 10,
+      return: 'representation'
+    }
   },
   schemas: [
     NorthwindModelSchema,
