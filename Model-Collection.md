@@ -6,8 +6,16 @@ If you know **BackboneJs**, a lot of the inspiration for this part comes from th
 
 ## Model
 
+### Attributes
+
+### Methods
+
 ### Events
 
 ## Collection
+
+### Attributes
+
+### Methods
 
 ### Events
