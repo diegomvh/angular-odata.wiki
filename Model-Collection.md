@@ -1,5 +1,13 @@
-# Model
+If you searched for articles on OData on the web, you may have come across the concept of "leaky abstraction". At this point the library makes use and abuse of it. :smile:
 
-# Collection
+Basically the intention is to encapsulate entities with behavior in structures called `models` and sets of entities with behavior in structures called `collections`.
 
-# Events
+If you know **BackboneJs**, a lot of the inspiration for this part comes from there, but taking advantage of the specifications of the OData standard and the bad, bad, bad practices of leaky abstraction.
+
+## Model
+
+### Events
+
+## Collection
+
+### Events
