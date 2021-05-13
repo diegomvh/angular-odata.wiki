@@ -39,8 +39,8 @@ export const NorthwindConfig = {
     prefer: {
       maxPageSize: 10,
       return: 'representation',
-      continueOnError?: false,
-      includeAnnotations?: '*'
+      continueOnError: false,
+      includeAnnotations: '*'
     }
   },
   schemas: [
