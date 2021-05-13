@@ -38,7 +38,9 @@ export const NorthwindConfig = {
     },
     prefer: {
       maxPageSize: 10,
-      return: 'representation'
+      return: 'representation',
+      continueOnError?: false,
+      includeAnnotations?: '*'
     }
   },
   schemas: [
@@ -48,3 +50,51 @@ export const NorthwindConfig = {
   parsers: EDM_PARSERS
 } as ApiConfig;
 ```
+
+## serviceRootUrl
+
+## name
+
+## version
+
+## creation
+
+## default
+
+## cache
+
+## errorHandler
+
+## options
+
+### stringAsEnum
+
+### ieee754Compatible
+
+### streaming
+
+### metadata
+
+### withCredentials
+
+### headers
+
+### params
+
+### fetchPolicy
+
+### etag
+
+#### ifMatch
+
+#### ifNoneMatch
+
+### prefer
+
+#### maxPageSize
+
+#### return
+
+#### continueOnError
+
+#### includeAnnotations
