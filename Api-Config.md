@@ -63,6 +63,8 @@ export const NorthwindConfig = {
 
 ## cache
 
+[cache](More About Cache)
+
 ## errorHandler
 
 ## options
