@@ -44,7 +44,7 @@ export const NorthwindConfig = {
       includeAnnotations: '*'
     }
     stripMetadata: 'minimal';
-    bodyQueryOptions: ['fetch']
+    bodyQueryOptions: ['filter', 'select']
   },
   schemas: [
     NorthwindModelSchema,
