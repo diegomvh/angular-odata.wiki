@@ -23,10 +23,6 @@ export const NorthwindConfig = {
   },
   options: {
     stringAsEnum: true,
-    ieee754Compatible: true,
-    streaming: true,
-    // 'minimal' | 'full' | 'none'
-    metadata: 'full',
     withCredentials: true,
     headers: {...},
     params: {...},
@@ -36,12 +32,19 @@ export const NorthwindConfig = {
       ifMatch: true,
       ifNoneMatch: false
     },
+    accept: {
+      // 'minimal' | 'full' | 'none'
+      metadata: 'minimal',
+      ieee754Compatible: true,
+    },
     prefer: {
       maxPageSize: 10,
       return: 'representation',
       continueOnError: false,
       includeAnnotations: '*'
     }
+    stripMetadata: 'minimal';
+    bodyQueryOptions: ['fetch']
   },
   schemas: [
     NorthwindModelSchema,
