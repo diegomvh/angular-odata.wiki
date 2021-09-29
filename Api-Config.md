@@ -74,8 +74,6 @@ export const NorthwindConfig = {
 
 ### stringAsEnum
 
-### streaming
-
 ### withCredentials
 
 ### headers
@@ -101,6 +99,8 @@ export const NorthwindConfig = {
 [Oasis](http://docs.oasis-open.org/odata/odata-json-format/v4.01/odata-json-format-v4.01.html#sec_RequestingtheJSONFormat)
 
 #### ieee754Compatible
+
+#### streaming
 
 ### prefer
 
