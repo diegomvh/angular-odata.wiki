@@ -74,11 +74,7 @@ export const NorthwindConfig = {
 
 ### stringAsEnum
 
-### ieee754Compatible
-
 ### streaming
-
-### metadata
 
 ### withCredentials
 
@@ -97,6 +93,14 @@ export const NorthwindConfig = {
 #### ifNoneMatch
 
 [Oasis](http://docs.oasis-open.org/odata/odata/v4.0/errata02/os/complete/part1-protocol/odata-v4.0-errata02-os-part1-protocol-complete.html#_Toc406398230)
+
+### accept
+
+#### metadata
+
+[Oasis](http://docs.oasis-open.org/odata/odata-json-format/v4.01/odata-json-format-v4.01.html#sec_RequestingtheJSONFormat)
+
+#### ieee754Compatible
 
 ### prefer
 
