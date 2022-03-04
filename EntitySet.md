@@ -2,6 +2,7 @@
 ```ts
 let airportsResource = this.airportsService.entities();
 ```
+
 ## entity
 
 ```ts
