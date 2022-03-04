@@ -2,6 +2,35 @@
 ```ts
 let airportsResource = this.airportsService.entities();
 ```
+## entity
+
+```ts
+let airportResource = airportsResource.entity('ARD');
+```
+
+## action
+
+```ts
+let actionResource = airportsResource.action('Default.Action');
+```
+
+## function
+
+```ts
+let functionResource = airportsResource.function('Default.Function');
+```
+
+## count
+
+```ts
+let countResource = airportsResource.count();
+```
+
+## cast
+
+```ts
+let castResource = airportsResource.cast('Type');
+```
 
 ## create
 
