@@ -1,21 +1,33 @@
 ## Event attributes
 
+
 **name** The name of the event
+
 **value**
+
 **previous**
+
 **options**
+
 **bubbling**
+
 **chain**
+
 **path**
+
 **model**
+
 **currentModel**
+
 **collection**
+
 **currentCollection**
 
 ## Event methods
 
-stopPropagation()
-visited(model)
+**stopPropagation()**
+
+**visited(model)**
 
 ## Catalog of Events
 Here's the list of built-in events, with arguments. You're also free to trigger your own events on Models and Collections as you see fit.
