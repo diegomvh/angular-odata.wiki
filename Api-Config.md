@@ -45,6 +45,8 @@ export const NorthwindConfig = {
     }
     stripMetadata: 'minimal';
     bodyQueryOptions: ['filter', 'select']
+    deleteRefBy: 'path',
+    nonParenthesisForEmptyParameterFunction: false
   },
   schemas: [
     NorthwindModelSchema,
@@ -119,3 +121,18 @@ export const NorthwindConfig = {
 #### includeAnnotations
 
 [Oasis](http://docs.oasis-open.org/odata/odata/v4.0/errata02/os/complete/part1-protocol/odata-v4.0-errata02-os-part1-protocol-complete.html#_Toc406398237)
+
+### stripMetadata
+
+### bodyQueryOptions
+
+[Oasis](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part2-url-conventions.html#sec_PassingQueryOptionsintheRequestBody)
+
+### deleteRefBy
+
+[Issue](https://github.com/OData/WebApi/issues/1974)
+[Issue](https://github.com/OData/WebApi/issues/1647)
+
+### nonParenthesisForEmptyParameterFunction
+
+[Issue](https://github.com/OData/AspNetCoreOData/issues/171)
