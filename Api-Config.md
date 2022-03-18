@@ -43,8 +43,8 @@ export const NorthwindConfig = {
       continueOnError: false,
       includeAnnotations: '*'
     }
-    stripMetadata: 'minimal';
-    bodyQueryOptions: ['filter', 'select']
+    stripMetadata: 'minimal',
+    bodyQueryOptions: ['filter', 'select'],
     deleteRefBy: 'path',
     nonParenthesisForEmptyParameterFunction: false
   },
