@@ -42,7 +42,7 @@ export const NorthwindConfig = {
       return: 'representation',
       continueOnError: false,
       includeAnnotations: '*'
-    }
+    },
     stripMetadata: 'minimal',
     bodyQueryOptions: ['filter', 'select'],
     deleteRefBy: 'path',
