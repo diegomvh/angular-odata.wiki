@@ -131,6 +131,7 @@ export const NorthwindConfig = {
 ### deleteRefBy
 
 [Issue](https://github.com/OData/WebApi/issues/1974)
+
 [Issue](https://github.com/OData/WebApi/issues/1647)
 
 ### nonParenthesisForEmptyParameterFunction
